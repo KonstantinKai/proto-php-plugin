@@ -55,3 +55,5 @@ jobs:
           artifacts: builds/php_tool.wasm,builds/php_tool.wasm.sha256
           artifactErrorsFailBuild: true
           skipIfReleaseExists: true
+          # The default "legacy" mode left proto-flutter-plugin v0.4.1 without the Latest badge.
+          makeLatest: true
